@@ -6,3 +6,8 @@ This GitBook contains everything needed to understand:
 - Node.js + TypeScript + Prisma + MySQL architecture
 - Development & production workflows
 - Commands, memory tricks, and best practices
+
+
+You can View at 
+
+https://nexttech.gitbook.io/docs/
